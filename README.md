@@ -6,17 +6,6 @@
 
 ---
 
-## 👥 Integrantes do Grupo 06 (4 Componentes)
-
-> *(Substituam os nomes abaixo pelos nomes completos e matrículas dos 4 integrantes antes de subir no Git)*
-
-1. **Integrante 1 (Líder):**  — *(Responsável pelo Módulo 1: Núcleo Matemático do Quadrado Mágico de Lo Shu)*
-2. **Integrante 2:**  — *(Responsável pelo Módulo 2: Motor Estratégico Invencível de 6 Camadas)*
-3. **Integrante 3:**  — *(Responsável pelo Módulo 3: Interface Dupla em Modo Texto e Validação de Entradas)*
-4. **Integrante 4:**  — *(Responsável pelo Módulo 4: Desafio do Grupo 06 — Reinício Dinâmico de Partida em Tempo Real e Pós-Jogo)*
-
----
-
 ## 🧠 Diferencial de Originalidade: Motor Baseado no Quadrado Mágico de Lo Shu
 
 Em vez de utilizar dezenas de estruturas condicionais (`if/else`) repetitivas para checar linhas, colunas e diagonais, ou algoritmos *Minimax* padronizados da internet, o **Grupo 06** projetou uma solução original fundamentada no **Isomorfismo entre o Jogo da Velha e o Quadrado Mágico $3 \times 3$ (Lo Shu)**:
